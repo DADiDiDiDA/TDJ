@@ -3,20 +3,24 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1797906609148,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "D:\\Automate\\Git-Maawork\\TDJ\\assets\\resource\\pipeline\\山河志派遣.json",
             "savedViewport": {
-                "x": -3335,
-                "y": 84,
-                "zoom": 0.66
+                "x": -4132,
+                "y": 132,
+                "zoom": 0.76
             },
             "filename": "山河志派遣",
-            "version": "v1.10.1"
+            "version": "v2.1.1"
         }
     },
     "$__mpe_external_返回主界面开始_山河志派遣": {
         "$__mpe_code": {
             "position": {
-                "x": 8036,
-                "y": 1120
+                "x": 8460,
+                "y": 1236
             }
         }
     },
@@ -26,8 +30,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 7719,
-                "y": 634
+                "x": 7887,
+                "y": 662
             }
         }
     },
@@ -56,8 +60,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6680,
-                "y": 502
+                "x": 6659,
+                "y": 445
             }
         }
     },
@@ -97,8 +101,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 7149,
-                "y": -215
+                "x": 7355,
+                "y": -182
             }
         }
     },
@@ -150,8 +154,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 5504,
-                "y": 105
+                "x": 5656,
+                "y": 63
             }
         }
     },
@@ -257,12 +261,41 @@
         "post_delay": 2000,
         "next": [
             "选择任务地区",
-            "[JumpBack]满足派遣条件开始执行-第二次"
+            "[JumpBack]满足派遣条件开始执行-第二次",
+            "[JumpBack]二次确认派遣"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6003,
-                "y": 179
+                "x": 5987,
+                "y": 202
+            }
+        }
+    },
+    "满足派遣条件开始执行-第二次": {
+        "max_hit": 25,
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1042,
+                    596,
+                    202,
+                    108
+                ],
+                "template": [
+                    "已激活派遣图标.png",
+                    "已激活的加入队列图标.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 2000,
+        "$__mpe_code": {
+            "position": {
+                "x": 6314,
+                "y": -36
             }
         }
     },
@@ -301,8 +334,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 7139,
-                "y": -560
+                "x": 7360,
+                "y": -602
             }
         }
     },
@@ -429,8 +462,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 5559,
-                "y": 713
+                "x": 5625,
+                "y": 701
             }
         }
     },
@@ -453,36 +486,33 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 7205,
-                "y": 236
+                "x": 7366,
+                "y": 360
             }
         }
     },
-    "满足派遣条件开始执行-第二次": {
-        "max_hit": 25,
+    "二次确认派遣": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
                 "roi": [
-                    1042,
-                    596,
-                    202,
-                    108
+                    720,
+                    502,
+                    119,
+                    56
                 ],
-                "template": [
-                    "已激活派遣图标.png",
-                    "已激活的加入队列图标.png"
+                "expected": [
+                    "确定"
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
-        "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 6311,
-                "y": 70
+                "x": 6362,
+                "y": 326
             }
         }
     }
