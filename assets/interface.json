@@ -2,9 +2,9 @@
     "interface_version": 2,
     "name": "TDJ",
     "label": "天地劫：幽城再临",
-    "description": "《天地劫：幽城再临》日常任务自动化",
+    "description": "《天地劫：幽城再临》自动化脚本：基于 MaaFramework，覆盖日常任务、灵脉光渊、蚀之隙与周常（支持桌面端与安卓端）",
     "license": "MIT",
-    "welcome": "欢迎！只能完成日常任务欧~",
+    "welcome": "欢迎使用《天地劫：幽城再临》自动化脚本！默认已勾选全部日常任务；脚本不会启动游戏，请先自行打开游戏并登录到主界面。",
     "version": "1.2.1",
     "controller": [
         {
@@ -16,12 +16,16 @@
                 "screencap": "PrintWindow",
                 "mouse": "Seize",
                 "keyboard": "Seize"
-            }
+            },
+            "label": "桌面端（Windows）",
+            "description": "连接窗口标题包含「天地劫」或「TDJ」的桌面客户端窗口（类名 UnityWndClass），PrintWindow 截图、Seize 鼠键"
         },
         {
             "name": "安卓端",
             "type": "Adb",
-            "display_short_side": 720
+            "display_short_side": 720,
+            "label": "安卓端（ADB）",
+            "description": "通过 ADB 连接安卓模拟器或真机，推荐 MuMu 模拟器（分辨率 1920 × 1080）"
         }
     ],
     "resource": [
@@ -38,28 +42,32 @@
             "entry": "返回主界面开始",
             "default_check": true,
             "doc": "自动登录游戏（启动游戏最好在设置里执行，这个不能开启游戏）",
-            "label": "进入游戏"
+            "label": "进入游戏",
+            "description": "自动登录进入游戏主界面（不启动游戏，请在启动器中启动）"
         },
         {
             "name": "领取邮件",
             "entry": "领取邮件开始",
             "default_check": true,
             "doc": "自动领取邮件",
-            "label": "领取邮件"
+            "label": "领取邮件",
+            "description": "领取邮箱内的全部奖励"
         },
         {
             "name": "赠送友情点",
             "entry": "赠送友情点开始",
             "default_check": true,
             "doc": "自动向好友赠送友情点（只有同服好友）",
-            "label": "赠送友情点"
+            "label": "赠送友情点",
+            "description": "向同服好友赠送友情点"
         },
         {
             "name": "山河志派遣",
             "entry": "山河志派遣开始",
             "default_check": true,
             "doc": "自动进行山河志派遣",
-            "label": "山河志派遣"
+            "label": "山河志派遣",
+            "description": "自动进行山河志派遣"
         },
         {
             "name": "刷灵脉光渊",
@@ -69,14 +77,16 @@
                 "刷灵脉光渊-选择属性"
             ],
             "doc": "刷一次灵脉光渊并领取旧世奖励",
-            "label": "刷灵脉光渊"
+            "label": "刷灵脉光渊",
+            "description": "刷取一次灵脉光渊并领取旧世奖励，可在选项中选择属性"
         },
         {
             "name": "刷蚀之隙",
             "entry": "刷蚀之隙开始",
             "default_check": true,
             "doc": "刷一次第一章简单难度的蚀之隙已完成日常任务",
-            "label": "刷蚀之隙"
+            "label": "刷蚀之隙",
+            "description": "刷取一次第一章简单难度的蚀之隙，以完成日常任务"
         },
         {
             "name": "刷体力",
@@ -86,49 +96,56 @@
                 "选择打什么关卡"
             ],
             "doc": "消耗体力进行扫荡",
-            "label": "刷体力"
+            "label": "刷体力",
+            "description": "按选项扫荡指定关卡，可选关卡、创命之间属性与刷取方式"
         },
         {
             "name": "天地阁加速",
             "entry": "天地阁加速开始",
             "default_check": true,
             "doc": "天地阁加速",
-            "label": "天地阁加速"
+            "label": "天地阁加速",
+            "description": "执行天地阁加速"
         },
         {
             "name": "幻境挑战",
             "entry": "幻境挑战开始",
             "default_check": true,
             "doc": "自动进行一次幻境挑战",
-            "label": "幻境挑战"
+            "label": "幻境挑战",
+            "description": "完成一次幻境挑战"
         },
         {
             "name": "每日免费召唤",
             "entry": "每日免费召唤开始",
             "default_check": true,
             "doc": "进行每日免费召唤一次",
-            "label": "每日免费召唤"
+            "label": "每日免费召唤",
+            "description": "进行每日免费召唤一次"
         },
         {
             "name": "通关文牒奖励",
             "entry": "通关文牒奖励开始",
             "default_check": true,
             "doc": "自动领取通关文牒的奖励",
-            "label": "通关文牒奖励"
+            "label": "通关文牒奖励",
+            "description": "领取通关文牒奖励"
         },
         {
             "name": "周常处理",
             "entry": "周常处理开始",
             "default_check": true,
             "doc": "自动处理旧世周常、三途川扫荡及周常奖励领取",
-            "label": "周常处理"
+            "label": "周常处理",
+            "description": "处理旧世周常、三途川扫荡与周常奖励领取"
         },
         {
             "name": "领取历练奖励",
             "entry": "领取历练奖励开始",
             "default_check": true,
             "doc": "自动领取历练任务的每日奖励",
-            "label": "领取历练奖励"
+            "label": "领取历练奖励",
+            "description": "领取历练任务的每日奖励"
         }
     ],
     "option": {
@@ -146,7 +163,8 @@
                                 "炎之灵脉"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取炎之灵脉"
                 },
                 {
                     "name": "冰之灵脉",
@@ -157,7 +175,8 @@
                                 "冰之灵脉"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取冰之灵脉"
                 },
                 {
                     "name": "雷之灵脉",
@@ -168,7 +187,8 @@
                                 "雷之灵脉"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取雷之灵脉"
                 },
                 {
                     "name": "光之灵脉",
@@ -179,7 +199,8 @@
                                 "光之灵脉"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取光之灵脉"
                 },
                 {
                     "name": "暗之灵脉",
@@ -190,7 +211,8 @@
                                 "暗之灵脉"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取暗之灵脉"
                 },
                 {
                     "name": "幽之灵脉",
@@ -201,10 +223,11 @@
                                 "幽之灵脉"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取幽之灵脉"
                 }
             ],
-            "description": "选择灵脉光渊 - 选择属性。"
+            "description": "选择「刷灵脉光渊」要刷取的灵脉属性，默认炎之灵脉"
         },
         "选择打什么关卡": {
             "type": "select",
@@ -225,7 +248,8 @@
                                 "[JumpBack]滑动屏幕进行关卡选择"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取创命之间（需继续选择属性）"
                 },
                 {
                     "name": "剑论九州",
@@ -240,7 +264,8 @@
                                 "[JumpBack]滑动屏幕进行关卡选择"
                             ]
                         }
-                    }
+                    },
+                    "description": "扫荡剑论九州"
                 },
                 {
                     "name": "海捕今",
@@ -255,7 +280,8 @@
                                 "[JumpBack]滑动屏幕进行关卡选择"
                             ]
                         }
-                    }
+                    },
+                    "description": "扫荡海捕今"
                 },
                 {
                     "name": "幻海魂渊",
@@ -270,7 +296,8 @@
                                 "[JumpBack]滑动屏幕进行关卡选择"
                             ]
                         }
-                    }
+                    },
+                    "description": "扫荡幻海魂渊"
                 },
                 {
                     "name": "魂海渊祭",
@@ -285,10 +312,11 @@
                                 "[JumpBack]滑动屏幕进行关卡选择"
                             ]
                         }
-                    }
+                    },
+                    "description": "扫荡魂海渊祭"
                 }
             ],
-            "description": "选择选择关卡。"
+            "description": "选择「刷体力」要刷取的关卡，默认创命之间"
         },
         "开始创命之间类型选择": {
             "type": "select",
@@ -304,7 +332,8 @@
                                 "火属相"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取火属相创命之间"
                 },
                 {
                     "name": "冰属相",
@@ -315,7 +344,8 @@
                                 "冰属相"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取冰属相创命之间"
                 },
                 {
                     "name": "雷属相",
@@ -326,7 +356,8 @@
                                 "雷属相"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取雷属相创命之间"
                 },
                 {
                     "name": "暗属相",
@@ -337,10 +368,11 @@
                                 "暗属相"
                             ]
                         }
-                    }
+                    },
+                    "description": "刷取暗属相创命之间"
                 }
             ],
-            "description": "选择创命之间 - 选择属性。"
+            "description": "选择创命之间的属性，默认火属相"
         },
         "刷取关卡方式选择-灵脉光渊": {
             "type": "select",
@@ -356,7 +388,8 @@
                                 "选择扫荡方式-灵脉光渊"
                             ]
                         }
-                    }
+                    },
+                    "description": "使用扫荡快速完成关卡"
                 },
                 {
                     "name": "正常对战",
@@ -367,10 +400,11 @@
                                 "选择正常对战方式-灵脉光渊"
                             ]
                         }
-                    }
+                    },
+                    "description": "正常进入关卡对战"
                 }
             ],
-            "description": "选择选择刷取方式。"
+            "description": "选择刷取关卡的方式，默认扫荡"
         }
     }
 }
